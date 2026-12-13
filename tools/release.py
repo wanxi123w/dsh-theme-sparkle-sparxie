@@ -2,7 +2,7 @@ from pathlib import Path
 from zipfile import ZipFile,ZIP_DEFLATED
 import hashlib,json,tarfile,subprocess
 root=Path(__file__).resolve().parents[1]
-plugin=root/'plugin'
+plugin=root  # 仓库布局：包就在仓库根目录
 dist=root/'dist'
 dist.mkdir(exist_ok=True)
 subprocess.run(['node',str(root/'tools/build.mjs')],check=True)
