@@ -1,0 +1,41 @@
+{
+  "name": "@local/dsh-theme-sparkle-sparxie",
+  "version": "1.0.17",
+  "author": "云离花",
+  "license": "MIT",
+  "description": "假面放送室 · 火花与花火的 DSH 昼夜直播间",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "Background",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wanxi123w/dsh-theme-sparkle-sparxie.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh-theme",
+    "deepseek-harness",
+    "theme"
+  ]
+}

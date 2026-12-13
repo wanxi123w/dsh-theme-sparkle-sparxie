@@ -1,0 +1,3 @@
+- insert:
+    - id: theme-sparkle-sparxie
+      name: '@local/dsh-theme-sparkle-sparxie'

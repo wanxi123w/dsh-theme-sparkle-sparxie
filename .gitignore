@@ -1,0 +1,9 @@
+node_modules/
+Background/
+dist/
+*.tgz
+*.zip
+*.bak
+.DS_Store
+Thumbs.db
+*.bak-*
